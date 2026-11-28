@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26T20:08:49+00:00",
+ "updated": "2026-11-28T20:07:41+00:00",
  "days": {
   "2026-10-31": {
    "date": "2026-10-31",
@@ -631,6 +631,38 @@
      "time": "17:45"
     }
    ]
+  },
+  "2026-11-28": {
+   "date": "2026-11-28",
+   "dayNo": 29,
+   "title": "Newsletter na spacerze, 16 opinii na karuzeli",
+   "lead": "Robię z rakietaOS graficzny newsletter BWT i 16-kafelkową karuzelę z opiniami klientek Mastermind. Ja 16 minut, rakietaOS 41, a 74 minuty wracają do mnie.",
+   "story": [
+    {
+     "text": "rakietaOS projektuje newsletter BWT „Podeszła do mnie i powiedziała: zarobiłam kupę kasy”. Grafika nagłówka z wyciętym zdjęciem, ZIP do MailerLite i wersja tekstowa.",
+     "time": "11:52"
+    },
+    {
+     "text": "Ja 6 minut, rakietaOS 11. Kiedyś prosty mail tekstowy jak notatka zajmował mi 30 minut. Taki graficzny ręcznie to 2–3 godziny, więc bez rakietaOS bym go nie robiła.",
+     "time": "11:52"
+    },
+    {
+     "text": "W tym czasie jestem na spacerze z psami.",
+     "time": "11:52"
+    },
+    {
+     "text": "Brief i screeny opinii. Powstaje karuzela BWT „Dlaczego klientki wybierają Rakietę Biznesu Mastermind”: 16 kafelków z opiniami, rozmyte screeny, podkreślenia markerem i logo Mastermind z rakietą.",
+     "time": "14:55"
+    },
+    {
+     "text": "Trzy rundy poprawek. Ja 10 minut, rakietaOS 30. Kiedyś rozbudowana karuzela to godzina. 50 minut wraca do mnie.",
+     "time": "14:55"
+    },
+    {
+     "text": "W tym czasie poprawiam landing pod reklamy.",
+     "time": "14:55"
+    }
+   ]
   }
  },
  "entries": [
@@ -1149,6 +1181,30 @@
    "meanwhile": "posprzątałam biurko",
    "note": "Brief, logo, zdjęcie + poprawki (kolory bez pomarańczu, oryginalne logo, treść pigułek, mentoring zamiast masterminda). Bazowo 1 h ręcznie za 3 kafelki, łącznie ze znalezieniem albo zrobieniem szablonu.",
    "id": "2026-11-26-1745-kafelki-stories-mastermind"
+  },
+  {
+   "date": "2026-11-28",
+   "time": "11:52",
+   "what": "System zaprojektował newsletter BWT „Podeszła do mnie i powiedziała: zarobiłam kupę kasy” (grafika nagłówka z wyciętym zdjęciem, ZIP do MailerLite + wersja tekstowa).",
+   "project": "CONTENT · Projektowanie karuzel",
+   "meMin": 6,
+   "osMin": 11,
+   "baseMin": 30,
+   "meanwhile": "Byłam na spacerze z psami.",
+   "note": "Czas bazowy 30 min = dawny prosty mail tekstowy, jak notatka (sam tekst Monika pisze dalej sama). Taki graficzny mail ręcznie zająłby jej 2–3 h, ale bez Claude by go nie robiła, bo stawia na prostotę.",
+   "id": "2026-11-28-1152-newsletter-kupe-kasy"
+  },
+  {
+   "date": "2026-11-28",
+   "time": "14:55",
+   "what": "Karuzela BWT „Dlaczego klientki wybierają Rakietę Biznesu Mastermind” – 16 kafelków z opiniami klientek (screeny rozmyte, podkreślenia markerem) i logo Mastermind z rakietą",
+   "project": "CONTENT · Projektowanie karuzel",
+   "meMin": 10,
+   "osMin": 30,
+   "baseMin": 60,
+   "meanwhile": "poprawiałam landing pod reklamy",
+   "note": "Brief, screeny opinii, 3 rundy poprawek. Rozmycie danych na screenach to nowa rzecz bez czasu bazowego. Bazowo rozbudowana karuzela 1 h.",
+   "id": "2026-11-28-1455-karuzela-rb-mastermind"
   }
  ]
 }
