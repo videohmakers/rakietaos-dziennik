@@ -22,7 +22,7 @@ from pathlib import Path
 
 BLOCKED = [r"rakieta\s+biznesu\s+live", r"\bRBL\b"]
 
-ENTRY_FIELDS = ["date", "time", "what", "project", "meMin", "osMin", "baseMin", "meanwhile", "note"]
+ENTRY_FIELDS = ["date", "time", "what", "project", "meMin", "osMin", "baseMin", "meanwhile", "note", "savedPLN", "plnNote"]
 DAY_FIELDS = ["date", "dayNo", "title", "lead", "story", "turbulence", "idea",
               "stagesTitle", "stages", "beforeAfter", "inspiration"]
 

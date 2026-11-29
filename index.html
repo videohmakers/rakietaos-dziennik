@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Dziennik pokładowy rakietaOS</title>
-<meta name="description" content="Dzień po dniu: jak buduję jednoosobowy biznes na własnym systemie AI. Co robię ja, co robi rakietaOS i ile czasu mi to oddaje.">
+<meta name="description" content="Dzień po dniu: jak buduję jednoosobowy biznes na własnym systemie AI. Co robię ja, co robi rakietaOS i ile czasu oraz pieniędzy mi to oddaje.">
 <meta property="og:title" content="Dziennik pokładowy rakietaOS">
-<meta property="og:description" content="Co robię ja, co robi mój system AI i ile czasu mi to oddaje. Dzień po dniu.">
+<meta property="og:description" content="Co robię ja, co robi mój system AI i ile czasu oraz pieniędzy mi to oddaje. Dzień po dniu.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://rakietaos.monikabochynska.pl/">
 <meta property="og:locale" content="pl_PL">
@@ -224,6 +224,18 @@ a { color: var(--kobalt-ciemny); }
 body { padding-bottom: 84px; }
 .to-top:hover { background: var(--kobalt-ciemny); }
 .to-top .sat { position: absolute; top: 4px; right: 4px; width: 12px; height: 12px; border-radius: 50%; background: var(--roz); border: 2px solid var(--biel); }
+.counters { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); margin-top: 32px; }
+.counters .counter { margin-top: 0; display: flex; flex-direction: column; }
+.counters .counter .body { flex: 1; gap: 18px 22px; }
+.counters .counter-data { flex: 1 1 200px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.pair .big { font-family: var(--font-display); font-size: clamp(28px, 4vw, 36px); line-height: 1; }
+.pair .big.os { color: var(--kobalt); }
+.money { font-family: var(--font-display); font-size: clamp(44px, 7vw, 60px); line-height: 1; color: var(--granat); }
+.coin { flex-shrink: 0; }
+.entry-media { display: flex; align-items: flex-end; gap: 12px; flex-wrap: wrap; margin-top: 10px; }
+.entry-img { display: block; width: 120px; max-width: 100%; height: auto; border-radius: 10px; box-shadow: var(--shadow); }
+.entry-link { font-weight: 700; font-size: 14px; color: var(--kobalt-ciemny); text-decoration: none; }
 </style>
 </head>
 <body>
@@ -238,33 +250,42 @@ body { padding-bottom: 84px; }
     </header>
     <div style="margin-top: 22px; display: grid; gap: 8px">
       <h1 class="title">Dziennik pokładowy Rakiety Biznesu</h1>
-      <p class="lede">Buduję cały swój jednoosobowy biznes na własnym systemie AI. Dzień po dniu pokazuję, co robię ja, co robi rakietaOS i ile czasu mi to oddaje.</p>
+      <p class="lede">Buduję cały swój jednoosobowy biznes na własnym systemie AI. Dzień po dniu pokazuję, co robię ja, co robi rakietaOS i ile czasu oraz pieniędzy mi to oddaje.</p>
     </div>
 
-    <section class="win counter" aria-label="Licznik lotu">
-      <div class="bar"><span class="dot r"></span><span class="dot w"></span><span class="dot o"></span><span class="t">Licznik lotu</span></div>
+    <div class="counters">
+    <section class="win counter" aria-label="Licznik lotu w czasie">
+      <div class="bar"><span class="dot r"></span><span class="dot w"></span><span class="dot o"></span><span class="t">Licznik lotu · czas</span></div>
       <div class="body">
-        <svg class="ring" width="140" height="140" viewBox="0 0 120 120" role="img" aria-label="Udział pracy rakietaOS w całej pracy">
+        <svg class="ring" width="96" height="96" viewBox="0 0 120 120" role="img" aria-label="Udział pracy rakietaOS w całej pracy">
           <circle cx="60" cy="60" r="46" fill="none" stroke="#DCE5FF" stroke-width="14"></circle>
           <circle id="ring-fill" cx="60" cy="60" r="46" fill="none" stroke="#3560D6" stroke-width="14" stroke-dasharray="0 289" transform="rotate(-90 60 60)"></circle>
           <circle cx="60" cy="14" r="8" fill="#E6367B"></circle>
         </svg>
         <div class="counter-data">
-          <div class="versus">
-            <div><div class="big num" id="c-me">–</div><div class="cap">moja praca</div></div>
-            <div class="vs">vs</div>
-            <div style="text-align: right"><div class="big os num" id="c-os">–</div><div class="cap" style="text-transform: none; letter-spacing: 0.04em">PRACA rakietaOS</div></div>
+          <div class="pair">
+            <div><div class="big num" id="c-me">–</div><div class="lbl">moja praca</div></div>
+            <div><div class="big os num" id="c-os">–</div><div class="lbl" style="text-transform: none; letter-spacing: 0.04em">PRACA rakietaOS</div></div>
           </div>
           <div class="rule"></div>
-          <div class="saved">
-            <span>Odzyskany czas dzięki rakietaOS do dziś</span>
-            <span class="pill num" id="c-saved">–</span>
-          </div>
+          <div class="saved"><span>Odzyskany czas do dziś</span><span class="pill num" id="c-saved">–</span></div>
           <p class="foot" id="c-foot">Wczytuję dziennik…</p>
         </div>
       </div>
     </section>
-
+    <section class="win counter" aria-label="Licznik lotu w pieniądzach">
+      <div class="bar"><span class="dot r"></span><span class="dot w"></span><span class="dot o"></span><span class="t">Licznik lotu · pieniądze</span></div>
+      <div class="body">
+        <svg class="coin" width="96" height="96" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="46" fill="#DCE5FF"></circle><circle cx="60" cy="60" r="46" fill="none" stroke="#3560D6" stroke-width="14"></circle><text x="60" y="72" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="34" fill="#0F1C3F">zł</text><circle cx="60" cy="14" r="8" fill="#E6367B"></circle></svg>
+        <div class="counter-data">
+          <div><div class="money num" id="c-pln">–</div><div class="lbl">zaoszczędzone po stawkach rynkowych</div></div>
+          <div class="rule"></div>
+          <div class="saved"><span>Zlecenia, których nie musiałam robić</span><span class="pill num" id="c-pln-n">–</span></div>
+          <p class="foot">Tyle kosztowałoby zlecenie tej pracy grafikowi, montażyście albo agencji.</p>
+        </div>
+      </div>
+    </section>
+    </div>
 
     <div class="jump-wrap"><button type="button" class="jump" id="jump">Przejdź do dziennika pokładowego <span class="brand">rakietaOS</span> <span class="arr" aria-hidden="true">↓</span></button></div>
 
@@ -313,7 +334,7 @@ body { padding-bottom: 84px; }
 (function () {
   var MONTHS = ["stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","września","października","listopada","grudnia"];
   var WEEKDAYS = ["niedziela","poniedziałek","wtorek","środa","czwartek","piątek","sobota"];
-  var state = { days: {}, entries: [], updated: "", loaded: { days: false, entries: false } };
+  var state = { days: {}, entries: [], updated: "", owner: false, loaded: { days: false, entries: false } };
   var showCount = 6;
   document.getElementById("more-btn").addEventListener("click", function () { showCount += 12; renderHome(); });
   var toTop = document.getElementById("to-top");
@@ -349,6 +370,15 @@ body { padding-bottom: 84px; }
     return Math.max(0, Number(e.baseMin) - (Number(e.meMin) || 0));
   }
   function visible(x) { return !x.private; }
+  function fmtPLN(n) {
+    n = Math.round(Number(n) || 0);
+    return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0") + "\u00a0zł";
+  }
+  function entryMedia(e) {
+    var img = (e.image && /^(covers\/[\w.\-]+|https:\/\/\S+)$/.test(e.image)) ? '<img class="entry-img" src="' + esc(e.image) + '" alt="' + esc(e.imageAlt || "Okładka") + '" loading="lazy">' : "";
+    var link = (e.link && /^https:\/\/\S+$/.test(e.link)) ? '<a class="entry-link" href="' + esc(e.link) + '" target="_blank" rel="noopener">' + esc(e.linkText || "Zobacz →") + "</a>" : "";
+    return (img || link) ? '<div class="entry-media">' + img + link + "</div>" : "";
+  }
 
   function byDate() {
     var map = {};
@@ -362,8 +392,8 @@ body { padding-bottom: 84px; }
     return map;
   }
   function totals(list) {
-    var t = { me: 0, os: 0, saved: 0 };
-    list.forEach(function (e) { t.me += Number(e.meMin) || 0; t.os += Number(e.osMin) || 0; t.saved += savedOf(e); });
+    var t = { me: 0, os: 0, saved: 0, pln: 0, plnN: 0 };
+    list.forEach(function (e) { t.me += Number(e.meMin) || 0; t.os += Number(e.osMin) || 0; t.saved += savedOf(e); var p = Number(e.savedPLN) || 0; if (p > 0) { t.pln += p; t.plnN += 1; } });
     return t;
   }
   var START = "2026-10-31";
@@ -375,6 +405,8 @@ body { padding-bottom: 84px; }
     document.getElementById("c-me").textContent = fmtMin(t.me);
     document.getElementById("c-os").textContent = fmtMin(t.os);
     document.getElementById("c-saved").textContent = fmtMin(t.saved);
+    document.getElementById("c-pln").textContent = fmtPLN(t.pln);
+    document.getElementById("c-pln-n").textContent = String(t.plnN);
     var share = (t.me + t.os) > 0 ? t.os / (t.me + t.os) : 0;
     var len = 2 * Math.PI * 46;
     document.getElementById("ring-fill").setAttribute("stroke-dasharray", (share * len).toFixed(1) + " " + len.toFixed(1));
@@ -385,7 +417,7 @@ body { padding-bottom: 84px; }
     else {
       var last = dates[0];
       var lt = totals(map[last] || []);
-      foot.textContent = "Suma z " + dates.length + " " + (dates.length === 1 ? "dnia" : "dni") + " lotu, ostatni: " + fmtDate(last) + " (ja " + fmtMin(lt.me) + ", rakietaOS " + fmtMin(lt.os) + "). Pierścień pokazuje, jaką część całej pracy wykonał system. Odzyskany czas liczę ostrożnie: tyle, ile ta sama praca zajmowała mi kiedyś, minus moja praca dziś.";
+      foot.textContent = "Suma z " + dates.length + " " + (dates.length === 1 ? "dnia" : "dni") + " lotu. Pierścień: część pracy wykonana przez system. Odzyskany czas: dawny czas ręcznej pracy minus moja praca dziś.";
     }
 
     var wrap = document.getElementById("days");
@@ -412,7 +444,8 @@ body { padding-bottom: 84px; }
         "<h3>" + title + "</h3>" +
         '<p class="lead">' + lead + "</p>" +
         '<div class="chips"><span class="chip num">ja ' + fmtMin(dt.me) + '</span><span class="chip num">rakietaOS ' + fmtMin(dt.os) + "</span>" +
-        (dt.saved ? '<span class="chip hl num">odzyskane ' + fmtMin(dt.saved) + "</span>" : "") + "</div>" +
+        (dt.saved ? '<span class="chip hl num">odzyskane ' + fmtMin(dt.saved) + "</span>" : "") +
+        (dt.pln ? '<span class="chip hl num">' + fmtPLN(dt.pln) + "</span>" : "") + "</div>" +
         turb +
         '<a class="more" href="#dzien-' + d + '">Czytaj cały dzień →</a>' +
         "</div></article>";
@@ -435,7 +468,7 @@ body { padding-bottom: 84px; }
     html += '<div class="stats">' +
       '<div class="stat"><div class="lbl">moja praca</div><div class="v num">' + fmtMin(dt.me) + "</div></div>" +
       '<div class="stat"><div class="lbl">praca rakietaOS</div><div class="v num">' + fmtMin(dt.os) + "</div></div>" +
-      '<div class="stat hl"><div class="lbl">odzyskany czas</div><div class="v num">' + fmtMin(dt.saved) + "</div></div>" +
+      '<div class="stat hl"><div class="lbl">odzyskany czas' + (dt.pln ? " i pieniądze" : "") + '</div><div class="v num">' + fmtMin(dt.saved) + (dt.pln ? " · " + fmtPLN(dt.pln) : "") + "</div></div>" +
       '<div class="stat"><div class="lbl">a ja w tym czasie</div><div class="v txt">' + (meanwhile.length ? esc(meanwhile.join(", ")) : "–") + "</div></div>" +
       "</div>";
     html += '<p class="method">Mój czas podaję sama. Czas rakietaOS to czas pracy systemu nad zadaniem. Odzyskany czas: dawny czas ręcznej pracy minus moja praca dziś.</p>';
@@ -468,8 +501,8 @@ body { padding-bottom: 84px; }
     if (list.length) {
       html += '<div class="win block"><div class="bar">' + BAR + '<span class="t">Wpisy z dnia</span></div><div class="log"><table><thead><tr><th>Godz.</th><th>Co zrobił rakietaOS</th><th>Ja</th><th>rakietaOS</th><th>Odzyskane</th><th>A ja w tym czasie</th></tr></thead><tbody>' +
         list.map(function (e) {
-          return '<tr><td class="n">' + esc(e.time || "–") + "</td><td>" + esc(e.what) + (e.project ? '<div class="small">' + esc(e.project) + "</div>" : "") + (e.note ? '<div class="small">' + esc(e.note) + "</div>" : "") + (e.private ? ' <span class="lock">prywatne</span>' : "") +
-            '</td><td class="n">' + fmtMin(e.meMin) + '</td><td class="n">' + fmtMin(e.osMin) + '</td><td class="n">' + (e.baseMin != null && e.baseMin !== "" ? fmtMin(savedOf(e)) : "–") +
+          return '<tr><td class="n">' + esc(e.time || "–") + "</td><td>" + esc(e.what) + (e.project ? '<div class="small">' + esc(e.project) + "</div>" : "") + (e.note ? '<div class="small">' + esc(e.note) + "</div>" : "") + (e.plnNote ? '<div class="small">' + esc(e.plnNote) + "</div>" : "") + entryMedia(e) + (e.private ? ' <span class="lock">prywatne</span>' : "") +
+            '</td><td class="n">' + fmtMin(e.meMin) + '</td><td class="n">' + fmtMin(e.osMin) + '</td><td class="n">' + (e.baseMin != null && e.baseMin !== "" ? fmtMin(savedOf(e)) : "–") + (Number(e.savedPLN) > 0 ? '<div class="small">' + fmtPLN(e.savedPLN) + "</div>" : "") +
             "</td><td>" + esc(e.meanwhile || "–") + "</td></tr>";
         }).join("") + "</tbody></table></div></div>";
     }
