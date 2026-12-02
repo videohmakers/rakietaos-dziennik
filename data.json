@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:07:41+00:00",
+ "updated": "2026-12-02T20:08:00+00:00",
  "days": {
   "2026-10-31": {
    "date": "2026-10-31",
@@ -663,6 +663,34 @@
      "time": "14:55"
     }
    ]
+  },
+  "2026-12-02": {
+   "date": "2026-12-02",
+   "dayNo": 33,
+   "title": "Inner Circle w jedno popołudnie",
+   "lead": "rakietaOS rozbudowuje stronę Inner Circle, wysyła ogłoszenia na WhatsApp, robi maile z grafikami, opis koszyka i przypomnienia do stycznia. Ja 60 minut, rakietaOS 75, a same maile kiedyś zajmowały mi 2 godziny.",
+   "story": [
+    {
+     "text": "rakietaOS rozbudowuje stronę Inner Circle: nowa sekcja „Co czeka Cię…” i znak ™.",
+     "time": "15:00"
+    },
+    {
+     "text": "Ogłoszenia idą na WhatsApp do Mastermindu i do Klubu.",
+     "time": "15:00"
+    },
+    {
+     "text": "Powstają maile z grafikami do EasyTools i opis koszyka dla Klubu. Przypomnienia zaplanowane aż do stycznia.",
+     "time": "15:00"
+    },
+    {
+     "text": "Ja 60 minut, rakietaOS 75. Same 2 maile z grafikami robiłam kiedyś ok. 2 godziny. Strona, WhatsAppy i przypomnienia to bonus, którego nie liczę.",
+     "time": "15:00"
+    },
+    {
+     "text": "W tym czasie jestem obok, piję herbatę i robię inne rzeczy na komputerze.",
+     "time": "15:00"
+    }
+   ]
   }
  },
  "entries": [
@@ -676,9 +704,9 @@
    "baseMin": 30,
    "meanwhile": "manicure",
    "note": "Nagranie 10 min + brief 5 min.",
-   "id": "2026-10-31-01-rolka",
    "savedPLN": 150,
-   "plnNote": "Wycena rynkowa (szac.): montaż rolki mówionej z napisami."
+   "plnNote": "Wycena rynkowa (szac.): montaż rolki mówionej z napisami.",
+   "id": "2026-10-31-01-rolka"
   },
   {
    "date": "2026-11-01",
@@ -690,9 +718,9 @@
    "baseMin": 90,
    "meanwhile": "kawa i spacer z psami",
    "note": "Jedna komenda. Bazowo 3 × 30 min.",
-   "id": "2026-11-01-01-trial",
    "savedPLN": 150,
-   "plnNote": "Wycena rynkowa (szac.): 3 przeróbki gotowej rolki na trial reels."
+   "plnNote": "Wycena rynkowa (szac.): 3 przeróbki gotowej rolki na trial reels.",
+   "id": "2026-11-01-01-trial"
   },
   {
    "date": "2026-11-01",
@@ -726,9 +754,9 @@
    "baseMin": 240,
    "meanwhile": "byłam cały czas przy komputerze i decydowałam",
    "note": "Bazowo 4 h mojej pracy przy współpracy z grafikiem (brief, rozmowy, uwagi do kolejnych rund). Kalendarzowo projekt logo u grafika to zwykle 2–6 tygodni, tu mniej niż godzina.",
-   "id": "2026-11-01-1031-branding",
    "savedPLN": 2500,
-   "plnNote": "Wycena rynkowa (szac.): identyfikacja marki rakietaOS: logo, kolory, kroje, wzory postów (logo u grafika śr. ok. 4 000 zł, liczę ostrożnie)."
+   "plnNote": "Wycena rynkowa (szac.): identyfikacja marki rakietaOS: logo, kolory, kroje, wzory postów (logo u grafika śr. ok. 4 000 zł, liczę ostrożnie).",
+   "id": "2026-11-01-1031-branding"
   },
   {
    "date": "2026-11-01",
@@ -773,9 +801,9 @@
    "baseMin": 180,
    "meanwhile": "oglądałam serial",
    "note": "Szacunek. Moja praca: akceptacja i uwagi. Bazowo: prosty landing w Easytools to ok. 30 min, ale landing tej jakości (Rakieta Biznesu) robię sama od kilku dni po godzinie i wciąż nie jest skończony, więc liczę co najmniej 3 h.",
-   "id": "2026-11-01-1652-soulmates-projekt",
    "savedPLN": 1500,
-   "plnNote": "Wycena rynkowa (szac.): projekt graficzny landingu (komputer + telefon)."
+   "plnNote": "Wycena rynkowa (szac.): projekt graficzny landingu (komputer + telefon).",
+   "id": "2026-11-01-1652-soulmates-projekt"
   },
   {
    "date": "2026-11-01",
@@ -798,9 +826,9 @@
    "baseMin": 80,
    "meanwhile": "",
    "note": "Szacunek. Bazowo: dwie grafiki robione ręcznie, ok. 40 min każda.",
-   "id": "2026-11-01-2001-plan-listopad",
    "savedPLN": 150,
-   "plnNote": "Wycena rynkowa (szac.): 2 grafiki z planem spotkań."
+   "plnNote": "Wycena rynkowa (szac.): 2 grafiki z planem spotkań.",
+   "id": "2026-11-01-2001-plan-listopad"
   },
   {
    "date": "2026-11-02",
@@ -836,9 +864,9 @@
    "baseMin": 60,
    "meanwhile": "Przy pisaniu tekstów cały czas byłam przy czacie, a w czasie robienia grafik poszłam zjeść obiad.",
    "note": "Czas bazowy według Moniki: pisanie ok. 30 min, grafika 30–60 min, razem min. godzina na porządne 5-kafelkowe stories.",
-   "id": "2026-11-02-1500-stories-claude-manychat",
    "savedPLN": 300,
-   "plnNote": "Wycena rynkowa (szac.): tekst + 5 grafik stories."
+   "plnNote": "Wycena rynkowa (szac.): tekst + 5 grafik stories.",
+   "id": "2026-11-02-1500-stories-claude-manychat"
   },
   {
    "date": "2026-11-02",
@@ -850,9 +878,9 @@
    "baseMin": 10,
    "meanwhile": "Kończyłam obiad – pierogi!",
    "note": "",
-   "id": "2026-11-02-1518-poprawki-stories",
    "savedPLN": 30,
-   "plnNote": "Wycena rynkowa (szac.): drobne poprawki stories."
+   "plnNote": "Wycena rynkowa (szac.): drobne poprawki stories.",
+   "id": "2026-11-02-1518-poprawki-stories"
   },
   {
    "date": "2026-11-03",
@@ -864,9 +892,9 @@
    "baseMin": 30,
    "meanwhile": "piłam zimową herbatkę z Krzysiem, który akurat wrócił z siłki :)",
    "note": "BWT, styl spokojny, dźwięk notatek: klawiatura; v1 66,7 s",
-   "id": "2026-11-03-1236-rolka-paradoks-eksperta",
    "savedPLN": 150,
-   "plnNote": "Wycena rynkowa (szac.): montaż rolki mówionej z napisami."
+   "plnNote": "Wycena rynkowa (szac.): montaż rolki mówionej z napisami.",
+   "id": "2026-11-03-1236-rolka-paradoks-eksperta"
   },
   {
    "date": "2026-11-04",
@@ -878,9 +906,9 @@
    "baseMin": 30,
    "meanwhile": "Bawiłam się z moimi pieskami, Bekonem i Phoebe, i drapałam Bekona po dupce.",
    "note": "Lista faz 1–6 dodana do narzędzi tylko na tę rolkę; skalowanie-final_v1.mp4, 1:27.",
-   "id": "2026-11-04-1718-rolka-6-faz-skalowania",
    "savedPLN": 250,
-   "plnNote": "Wycena rynkowa (szac.): montaż rolki z animowaną listą i planszami."
+   "plnNote": "Wycena rynkowa (szac.): montaż rolki z animowaną listą i planszami.",
+   "id": "2026-11-04-1718-rolka-6-faz-skalowania"
   },
   {
    "date": "2026-11-05",
@@ -891,9 +919,9 @@
    "osMin": 25,
    "meanwhile": "wysyłałam pliki do księgowej",
    "note": "Czasu bazowego dla rolki trendowej nie podałaś, więc baseMin zostaje puste do uzupełnienia.",
-   "id": "2026-11-05-1720-rolka-trend-mentorka",
    "savedPLN": 150,
-   "plnNote": "Wycena rynkowa (szac.): montaż rolki pod trend muzyczny."
+   "plnNote": "Wycena rynkowa (szac.): montaż rolki pod trend muzyczny.",
+   "id": "2026-11-05-1720-rolka-trend-mentorka"
   },
   {
    "date": "2026-11-05",
@@ -905,9 +933,9 @@
    "baseMin": 15,
    "meanwhile": "zleciłam jeszcze dwie okładki w innych oknach i poszłam do sklepu",
    "note": "Zlecenie zajęło mi ok. 5 sekund.",
-   "id": "2026-11-05-1935-okladka-rolka-mentorka",
    "savedPLN": 50,
-   "plnNote": "Wycena rynkowa (szac.): okładka rolki."
+   "plnNote": "Wycena rynkowa (szac.): okładka rolki.",
+   "id": "2026-11-05-1935-okladka-rolka-mentorka"
   },
   {
    "date": "2026-11-05",
@@ -919,9 +947,9 @@
    "baseMin": 15,
    "meanwhile": "Poszłam do sklepu. Zleciłam pod rząd 3 okładki w trzech czatach (razem ok. 15 sekund mojej pracy), a jak wróciłam, okładki były gotowe.",
    "note": "Moja praca: 5 sekund, jedno zdanie „zrób mi okładkę”. skalowanie-okladka.png, 1080×1920.",
-   "id": "2026-11-05-1938-okladka-6-faz-skalowania",
    "savedPLN": 50,
-   "plnNote": "Wycena rynkowa (szac.): okładka rolki."
+   "plnNote": "Wycena rynkowa (szac.): okładka rolki.",
+   "id": "2026-11-05-1938-okladka-6-faz-skalowania"
   },
   {
    "date": "2026-11-05",
@@ -933,9 +961,9 @@
    "baseMin": 15,
    "meanwhile": "poszłam do sklepu, wracam, a okładki są",
    "note": "Moja praca: ok. 5 sekund (jedno zdanie: „zrób mi okładkę”). Zlecone równolegle w 3 oknach.",
-   "id": "2026-11-05-1938-okladka-paradoks-eksperta",
    "savedPLN": 50,
-   "plnNote": "Wycena rynkowa (szac.): okładka rolki."
+   "plnNote": "Wycena rynkowa (szac.): okładka rolki.",
+   "id": "2026-11-05-1938-okladka-paradoks-eksperta"
   },
   {
    "date": "2026-11-07",
@@ -947,9 +975,9 @@
    "baseMin": 480,
    "meanwhile": "Oglądałam transmisję MMA na Canal+.",
    "note": "Te same teksty i ta sama kolejność sekcji, zmieniony tylko wygląd. Ręcznie zajęłoby mi to kilka dni; liczę ostrożnie 8 godzin. https://klub-rb.monikabochynska.pl/",
-   "id": "2026-11-07-2055-klub-rb-odswiezenie",
    "savedPLN": 2000,
-   "plnNote": "Wycena rynkowa (szac.): nowa odsłona strony Klubu RB."
+   "plnNote": "Wycena rynkowa (szac.): nowa odsłona strony Klubu RB.",
+   "id": "2026-11-07-2055-klub-rb-odswiezenie"
   },
   {
    "date": "2026-11-07",
@@ -961,9 +989,9 @@
    "baseMin": 180,
    "meanwhile": "Dalej oglądałam MMA na Canal+.",
    "note": "Paleta bazowa BWT: #E6367B, #D87AD4, #FEA116, #454355, #FFFFFF plus odcienie dopełniające (pink-deep, noc, jasne tła).",
-   "id": "2026-11-07-2215-design-system-bwt",
    "savedPLN": 1000,
-   "plnNote": "Wycena rynkowa (szac.): spisanie systemu marki (księga znaku w wersji podstawowej)."
+   "plnNote": "Wycena rynkowa (szac.): spisanie systemu marki (księga znaku w wersji podstawowej).",
+   "id": "2026-11-07-2215-design-system-bwt"
   },
   {
    "date": "2026-11-08",
@@ -975,9 +1003,9 @@
    "baseMin": 180,
    "meanwhile": "Piłam kawę.",
    "note": "Pierwsza wersja makiety powstała 7.11 w nocy, poprawki i system marki rano. Czas bazowy przyjęty ostrożnie: 3 h.",
-   "id": "2026-11-08-0935-klub-rb-okladka-linie",
    "savedPLN": 600,
-   "plnNote": "Wycena rynkowa (szac.): makieta strony w nowym stylu, 2 wersje."
+   "plnNote": "Wycena rynkowa (szac.): makieta strony w nowym stylu, 2 wersje.",
+   "id": "2026-11-08-0935-klub-rb-okladka-linie"
   },
   {
    "date": "2026-11-08",
@@ -989,9 +1017,9 @@
    "baseMin": 480,
    "meanwhile": "Szykowałam obiad.",
    "note": "Kosmiczna Oferta, Mapa unikalnego konceptu, system 4Z, sprzedaż w DM; nazwiska Klientek rozmyte; gotowe PNG i PDF. Czas bazowy: cały dzień (perfekcjonizm).",
-   "id": "2026-11-08-1143-prezentacja-vsl-mastermind",
    "savedPLN": 1500,
-   "plnNote": "Wycena rynkowa (szac.): przeprojektowanie prezentacji 36 slajdów."
+   "plnNote": "Wycena rynkowa (szac.): przeprojektowanie prezentacji 36 slajdów.",
+   "id": "2026-11-08-1143-prezentacja-vsl-mastermind"
   },
   {
    "date": "2026-11-08",
@@ -1003,9 +1031,9 @@
    "baseMin": 60,
    "meanwhile": "",
    "note": "Czas bazowy według Moniki: prosta karuzela ok. 30 min, rozbudowana (fancy) jak ta ok. 1 h.",
-   "id": "2026-11-08-1652-karuzela-klub-rb",
    "savedPLN": 300,
-   "plnNote": "Wycena rynkowa (szac.): rozbudowana karuzela."
+   "plnNote": "Wycena rynkowa (szac.): rozbudowana karuzela.",
+   "id": "2026-11-08-1652-karuzela-klub-rb"
   },
   {
    "date": "2026-11-09",
@@ -1017,9 +1045,9 @@
    "baseMin": 45,
    "meanwhile": "Byłam na spacerze z psami.",
    "note": "Czas bazowy: rolka 30 min + okładka 15 min. Poprawka v2: napisy od razu w całości, bez pojawiania się słowo po słowie.",
-   "id": "2026-11-09-1145-rolka-szostka",
    "savedPLN": 200,
-   "plnNote": "Wycena rynkowa (szac.): przemontowanie rolki + okładka."
+   "plnNote": "Wycena rynkowa (szac.): przemontowanie rolki + okładka.",
+   "id": "2026-11-09-1145-rolka-szostka"
   },
   {
    "date": "2026-11-10",
@@ -1031,9 +1059,9 @@
    "baseMin": 60,
    "meanwhile": "Czytałam książkę.",
    "note": "Czas bazowy: rozbudowana karuzela 1 h. Pierwsza wersja w złym stylu (zmienne tła, numerki), poprawiona wg karuzeli THE 50K SHIFT; styl zapisany w systemie marki.",
-   "id": "2026-11-10-1447-karuzela-rakieta-z-action",
    "savedPLN": 300,
-   "plnNote": "Wycena rynkowa (szac.): rozbudowana karuzela."
+   "plnNote": "Wycena rynkowa (szac.): rozbudowana karuzela.",
+   "id": "2026-11-10-1447-karuzela-rakieta-z-action"
   },
   {
    "date": "2026-11-10",
@@ -1056,9 +1084,9 @@
    "baseMin": 30,
    "meanwhile": "malowałam się do nagrania kolejnej rolki",
    "note": "Nowy typ rolki DIALOG: bez hooka, bez plansz i zbliżeń; inspiracja: mindset-final_v2.",
-   "id": "2026-11-11-1134-rolka-dialog-presja-wolnosc",
    "savedPLN": 150,
-   "plnNote": "Wycena rynkowa (szac.): montaż rolki-dialogu."
+   "plnNote": "Wycena rynkowa (szac.): montaż rolki-dialogu.",
+   "id": "2026-11-11-1134-rolka-dialog-presja-wolnosc"
   },
   {
    "date": "2026-11-11",
@@ -1069,9 +1097,9 @@
    "osMin": 15,
    "meanwhile": "",
    "note": "Czas bazowy niepoliczalny: ręcznie dałoby się zrobić najwyżej jeden szablon, przez co każda karuzela wyglądałaby tak samo. Skill sprawia, że każda karuzela jest inna, a jednocześnie w tym samym stylu.",
-   "id": "2026-11-11-1544-skill-bwt-projektowanie-karuzel",
    "savedPLN": 400,
-   "plnNote": "Wycena rynkowa (szac.): szablon karuzel u grafika."
+   "plnNote": "Wycena rynkowa (szac.): szablon karuzel u grafika.",
+   "id": "2026-11-11-1544-skill-bwt-projektowanie-karuzel"
   },
   {
    "date": "2026-11-11",
@@ -1083,9 +1111,9 @@
    "baseMin": 120,
    "meanwhile": "grałam w Heroes of Might and Magic 3",
    "note": "Czas bazowy: rolka split screen 2 h (zapisany na stałe).",
-   "id": "2026-11-11-1839-rolka-split-screen-easytools",
    "savedPLN": 300,
-   "plnNote": "Wycena rynkowa (szac.): montaż rolki split screen z 3 nagrań."
+   "plnNote": "Wycena rynkowa (szac.): montaż rolki split screen z 3 nagrań.",
+   "id": "2026-11-11-1839-rolka-split-screen-easytools"
   },
   {
    "date": "2026-11-13",
@@ -1097,9 +1125,9 @@
    "baseMin": 30,
    "meanwhile": "Jadłam śniadanie, piłam sobie herbatę.",
    "note": "Czas bazowy: 4 h na całą mapę (persony, etapy, hooki, wezwania), rozłożone na 4 wpisy (30/60/90/60 min).",
-   "id": "2026-11-13-1039-persony-soul-mates",
    "savedPLN": 300,
-   "plnNote": "Wycena rynkowa (szac.): research: mapa person zakupowych."
+   "plnNote": "Wycena rynkowa (szac.): research: mapa person zakupowych.",
+   "id": "2026-11-13-1039-persony-soul-mates"
   },
   {
    "date": "2026-11-13",
@@ -1111,9 +1139,9 @@
    "baseMin": 60,
    "meanwhile": "Jadłam śniadanie, piłam sobie herbatę.",
    "note": "Część 4-godzinnego czasu bazowego całej mapy.",
-   "id": "2026-11-13-1050-persony-etapy-swiadomosci",
    "savedPLN": 500,
-   "plnNote": "Wycena rynkowa (szac.): research: mapa bolączek i przekonań w 5 etapach świadomości."
+   "plnNote": "Wycena rynkowa (szac.): research: mapa bolączek i przekonań w 5 etapach świadomości.",
+   "id": "2026-11-13-1050-persony-etapy-swiadomosci"
   },
   {
    "date": "2026-11-13",
@@ -1125,9 +1153,9 @@
    "baseMin": 90,
    "meanwhile": "Jadłam śniadanie, piłam sobie herbatę.",
    "note": "Część 4-godzinnego czasu bazowego całej mapy. Monika: sama nie wymyśliłaby tylu hooków.",
-   "id": "2026-11-13-1101-275-hookow-soul-mates",
    "savedPLN": 600,
-   "plnNote": "Wycena rynkowa (szac.): copywriting: 275 hooków."
+   "plnNote": "Wycena rynkowa (szac.): copywriting: 275 hooków.",
+   "id": "2026-11-13-1101-275-hookow-soul-mates"
   },
   {
    "date": "2026-11-13",
@@ -1139,9 +1167,9 @@
    "baseMin": 60,
    "meanwhile": "Jadłam śniadanie, piłam sobie herbatę.",
    "note": "Część 4-godzinnego czasu bazowego całej mapy.",
-   "id": "2026-11-13-1150-111-wezwan-soul-mates",
    "savedPLN": 300,
-   "plnNote": "Wycena rynkowa (szac.): copywriting: 111 wezwań do działania."
+   "plnNote": "Wycena rynkowa (szac.): copywriting: 111 wezwań do działania.",
+   "id": "2026-11-13-1150-111-wezwan-soul-mates"
   },
   {
    "date": "2026-11-14",
@@ -1153,9 +1181,9 @@
    "baseMin": 15,
    "meanwhile": "Poszłam na kawę.",
    "note": "Czas bazowy 15 min to ładna wersja w Canvie; bezpośrednio na Instagramie zajęłoby ok. 5 min.",
-   "id": "2026-11-14-1030-kafelek-stories-skill-prompt",
    "savedPLN": 50,
-   "plnNote": "Wycena rynkowa (szac.): 1 grafika stories."
+   "plnNote": "Wycena rynkowa (szac.): 1 grafika stories.",
+   "id": "2026-11-14-1030-kafelek-stories-skill-prompt"
   },
   {
    "date": "2026-11-14",
@@ -1167,9 +1195,9 @@
    "baseMin": 40,
    "meanwhile": "poszłam na kawę, zająć się życiem (w tym czasie w innych okienkach montaż rolki i karuzeli)",
    "note": "Teksty gotowe wcześniej. Baza: grafika do Stories 30–60 min za 5 kafelków, więc ok. 40 min za 4. Jedna poprawka układu kafelka 4.",
-   "id": "2026-11-14-1045-stories-rakietaos",
    "savedPLN": 200,
-   "plnNote": "Wycena rynkowa (szac.): 4 grafiki stories."
+   "plnNote": "Wycena rynkowa (szac.): 4 grafiki stories.",
+   "id": "2026-11-14-1045-stories-rakietaos"
   },
   {
    "date": "2026-11-14",
@@ -1180,9 +1208,9 @@
    "osMin": 11,
    "meanwhile": "miałam iść do sklepu, ale zdążyłam się tylko ubrać, a rolka już była gotowa",
    "note": "Bez pliku projektu ręcznie niewykonalne; jedyna opcja to zasłanianie starych napisów tłem. Nowa możliwość, nie oszczędność czasu.",
-   "id": "2026-11-14-1227-rolka-2022-2026",
    "savedPLN": 200,
-   "plnNote": "Wycena rynkowa (szac.): montaż rolki od nowa z usunięciem wypalonych napisów."
+   "plnNote": "Wycena rynkowa (szac.): montaż rolki od nowa z usunięciem wypalonych napisów.",
+   "id": "2026-11-14-1227-rolka-2022-2026"
   },
   {
    "date": "2026-11-15",
@@ -1194,9 +1222,9 @@
    "baseMin": 2400,
    "meanwhile": "praktycznie cały czas siedziałam z Tobą; w przerwach spacer z psami, herbata, zrobiłam i zjadłam obiad, obejrzałam odcinek serialu",
    "note": "Sama nie byłabym w stanie zrobić takiej strony – musiałabym ją zlecić; oszczędność ok. 2500–3000 zł. Wcześniej tyle godzin, ile poszło dziś na całą stronę, poświęciłam sama na 2 pierwsze sekcje bez zadowalającego efektu (baseMin szacunkowy, ok. 40 h).",
-   "id": "2026-11-15-1121-landing-mastermind-rb",
    "savedPLN": 2500,
-   "plnNote": "Wycena rynkowa (szac.): kompletny landing u wykonawcy (wycena 2 500–3 000 zł, liczę dolną granicę)."
+   "plnNote": "Wycena rynkowa (szac.): kompletny landing u wykonawcy (wycena 2 500–3 000 zł, liczę dolną granicę).",
+   "id": "2026-11-15-1121-landing-mastermind-rb"
   },
   {
    "date": "2026-11-16",
@@ -1207,9 +1235,9 @@
    "osMin": 40,
    "meanwhile": "jadłam śniadanie",
    "note": "Nowa rzecz: licznik + automatyczny powrót do poprzedniej wersji po terminie, wcześniej poza moim zasięgiem. Przy okazji: szkic wiadomości o przerwie świątecznej dla obecnych klientek i zapis do regulaminu.",
-   "id": "2026-11-16-0950-akcja-listopadowa",
    "savedPLN": 300,
-   "plnNote": "Wycena rynkowa (szac.): akcja promocyjna na landingu: pasek z odliczaniem, ramka bonusów."
+   "plnNote": "Wycena rynkowa (szac.): akcja promocyjna na landingu: pasek z odliczaniem, ramka bonusów.",
+   "id": "2026-11-16-0950-akcja-listopadowa"
   },
   {
    "date": "2026-11-17",
@@ -1221,9 +1249,9 @@
    "baseMin": 60,
    "meanwhile": "oglądałam serial",
    "note": "Brief i zdjęcia + 2 poprawki (duże WTF is, akcenty). Bazowo rozbudowana karuzela 1 h.",
-   "id": "2026-11-17-1948-karuzela-wtf-mastermind",
    "savedPLN": 300,
-   "plnNote": "Wycena rynkowa (szac.): rozbudowana karuzela."
+   "plnNote": "Wycena rynkowa (szac.): rozbudowana karuzela.",
+   "id": "2026-11-17-1948-karuzela-wtf-mastermind"
   },
   {
    "date": "2026-11-26",
@@ -1234,9 +1262,9 @@
    "osMin": 12,
    "meanwhile": "posprzątałam biurko",
    "note": "Screeny, przykład i 4 poprawki (piątka, mocniejsze rozmycie zdjęcia, głosówka → wiadomość Ady). Nowa rzecz: ręcznie w Canvie rozmycie nie wychodziło ładnie, więc brak czasu bazowego.",
-   "id": "2026-11-26-1709-screeny-ada-blur",
    "savedPLN": 100,
-   "plnNote": "Wycena rynkowa (szac.): obróbka i anonimizacja screenów."
+   "plnNote": "Wycena rynkowa (szac.): obróbka i anonimizacja screenów.",
+   "id": "2026-11-26-1709-screeny-ada-blur"
   },
   {
    "date": "2026-11-26",
@@ -1248,9 +1276,9 @@
    "baseMin": 60,
    "meanwhile": "posprzątałam biurko",
    "note": "Brief, logo, zdjęcie + poprawki (kolory bez pomarańczu, oryginalne logo, treść pigułek, mentoring zamiast masterminda). Bazowo 1 h ręcznie za 3 kafelki, łącznie ze znalezieniem albo zrobieniem szablonu.",
-   "id": "2026-11-26-1745-kafelki-stories-mastermind",
    "savedPLN": 150,
-   "plnNote": "Wycena rynkowa (szac.): 3 grafiki stories."
+   "plnNote": "Wycena rynkowa (szac.): 3 grafiki stories.",
+   "id": "2026-11-26-1745-kafelki-stories-mastermind"
   },
   {
    "date": "2026-11-28",
@@ -1262,9 +1290,9 @@
    "baseMin": 30,
    "meanwhile": "Byłam na spacerze z psami.",
    "note": "Czas bazowy 30 min = dawny prosty mail tekstowy, jak notatka (sam tekst Monika pisze dalej sama). Taki graficzny mail ręcznie zająłby jej 2–3 h, ale bez Claude by go nie robiła, bo stawia na prostotę.",
-   "id": "2026-11-28-1152-newsletter-kupe-kasy",
    "savedPLN": 300,
-   "plnNote": "Wycena rynkowa (szac.): projekt graficznego newslettera."
+   "plnNote": "Wycena rynkowa (szac.): projekt graficznego newslettera.",
+   "id": "2026-11-28-1152-newsletter-kupe-kasy"
   },
   {
    "date": "2026-11-28",
@@ -1276,9 +1304,21 @@
    "baseMin": 60,
    "meanwhile": "poprawiałam landing pod reklamy",
    "note": "Brief, screeny opinii, 3 rundy poprawek. Rozmycie danych na screenach to nowa rzecz bez czasu bazowego. Bazowo rozbudowana karuzela 1 h.",
-   "id": "2026-11-28-1455-karuzela-rb-mastermind",
    "savedPLN": 300,
-   "plnNote": "Wycena rynkowa (szac.): rozbudowana karuzela."
+   "plnNote": "Wycena rynkowa (szac.): rozbudowana karuzela.",
+   "id": "2026-11-28-1455-karuzela-rb-mastermind"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "15:00",
+   "what": "rakietaOS rozbudowała stronę Inner Circle (sekcja „Co czeka Cię…”, ™), wysłała ogłoszenia na WhatsApp do Mastermindu i Klubu, przygotowała maile z grafikami do EasyTools, opis koszyka dla Klubu i zaplanowała przypomnienia do stycznia.",
+   "project": "RAKIETY BIZNESU",
+   "meMin": 60,
+   "osMin": 75,
+   "baseMin": 120,
+   "meanwhile": "Byłam obok, piłam herbatę i robiłam inne rzeczy na komputerze.",
+   "note": "baseMin to tylko 2 maile z grafikami (wg Moniki ok. 2 h); strona, WhatsAppy, opis koszyka i przypomnienia niewliczone.",
+   "id": "2026-12-02-1500-inner-circle-mastermind-klub"
   }
  ]
 }
