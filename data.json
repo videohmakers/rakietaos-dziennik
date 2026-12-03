@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:08:00+00:00",
+ "updated": "2026-12-03T20:07:59+00:00",
  "days": {
   "2026-10-31": {
    "date": "2026-10-31",
@@ -691,6 +691,30 @@
      "time": "15:00"
     }
    ]
+  },
+  "2026-12-03": {
+   "date": "2026-12-03",
+   "dayNo": 34,
+   "title": "Byłe Rakiety dostają zaproszenie",
+   "lead": "rakietaOS przygotowuje mail do byłych Rakiet z zaproszeniem do THE INNER Circle, planuje przypomnienia i poprawia przycisk na stronie. Ja 20 minut, rakietaOS 35.",
+   "story": [
+    {
+     "text": "rakietaOS przygotowuje mail do byłych Rakiet z zaproszeniem na Rakieta Biznesu™ THE INNER Circle: 5 grafik, teksty i ZIP do MailerLite.",
+     "time": "15:00"
+    },
+    {
+     "text": "Trzy rundy poprawek. Wysyłka z MailerLite po moim OK.",
+     "time": "15:00"
+    },
+    {
+     "text": "Przypomnienia zaplanowane na 9.12 i 15.12. Przy okazji poprawiony przycisk w hero strony.",
+     "time": "15:00"
+    },
+    {
+     "text": "Ja 20 minut, rakietaOS 35. W tym czasie oglądam filmy na YouTubie.",
+     "time": "15:00"
+    }
+   ]
   }
  },
  "entries": [
@@ -1319,6 +1343,17 @@
    "meanwhile": "Byłam obok, piłam herbatę i robiłam inne rzeczy na komputerze.",
    "note": "baseMin to tylko 2 maile z grafikami (wg Moniki ok. 2 h); strona, WhatsAppy, opis koszyka i przypomnienia niewliczone.",
    "id": "2026-12-02-1500-inner-circle-mastermind-klub"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "15:00",
+   "what": "System przygotował mail do byłych Rakiet z zaproszeniem na Rakieta Biznesu™ THE INNER Circle (5 grafik, teksty, ZIP do MailerLite, 3 rundy poprawek), zaplanował przypomnienia 9.12 i 15.12 i poprawił przycisk w hero strony.",
+   "project": "RAKIETY BIZNESU",
+   "meMin": 20,
+   "osMin": 35,
+   "meanwhile": "Oglądałam filmy na YouTubie.",
+   "note": "Czas bazowy (ręczny mail z grafikami) do uzupełnienia przez Monikę. Wysyłka z MailerLite po OK Moniki.",
+   "id": "2026-12-03-1500-byle-rakiety-inner-circle-mail"
   }
  ]
 }
