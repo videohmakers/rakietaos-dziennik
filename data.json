@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:07:59+00:00",
+ "updated": "2026-12-05T20:07:37+00:00",
  "days": {
   "2026-10-31": {
    "date": "2026-10-31",
@@ -715,6 +715,34 @@
      "time": "15:00"
     }
    ]
+  },
+  "2026-12-05": {
+   "date": "2026-12-05",
+   "dayNo": 36,
+   "title": "Oferta SOUL MATES stoi, a ja nic nie przeklikuję",
+   "lead": "rakietaOS buduje i publikuje w Easytools stronę oferty specjalnej SOUL MATES, zakłada dwa kursy z paywallem i ustawia przekierowania. Ja 35 minut, rakietaOS 60, a ręcznie siedziałabym nad tym co najmniej 105 minut.",
+   "story": [
+    {
+     "text": "rakietaOS buduje stronę oferty specjalnej SOUL MATES: pakiet za 111 zł, na bazie screena od Karoliny. Strona od razu publikowana w Easytools.",
+     "time": "17:05"
+    },
+    {
+     "text": "Guziki strony głównej przepięte na nową ofertę.",
+     "time": "17:05"
+    },
+    {
+     "text": "Powstają kursy STRONA OFERTOWA™ i TWOJA „TAK”-OFERTA™ z paywallem. Przekierowania po zakupie ustawione.",
+     "time": "17:05"
+    },
+    {
+     "text": "Ja 35 minut, rakietaOS 60. Ręcznie wszystko trzeba by przeklikać w Easytools, czyli co najmniej 3 razy dłużej. Odzyskuję 70 minut.",
+     "time": "17:05"
+    },
+    {
+     "text": "W tym czasie oglądam nowy film wojenny.",
+     "time": "17:05"
+    }
+   ]
   }
  },
  "entries": [
@@ -1342,6 +1370,8 @@
    "baseMin": 120,
    "meanwhile": "Byłam obok, piłam herbatę i robiłam inne rzeczy na komputerze.",
    "note": "baseMin to tylko 2 maile z grafikami (wg Moniki ok. 2 h); strona, WhatsAppy, opis koszyka i przypomnienia niewliczone.",
+   "savedPLN": 1050,
+   "plnNote": "Wycena rynkowa (szac.): rozbudowa strony Inner Circle o sekcję i poprawki (300 zł) + 2 maile z grafikami: Mastermind i Klub (2 × 300 zł) + opis produktu do koszyka (150 zł).",
    "id": "2026-12-02-1500-inner-circle-mastermind-klub"
   },
   {
@@ -1353,7 +1383,23 @@
    "osMin": 35,
    "meanwhile": "Oglądałam filmy na YouTubie.",
    "note": "Czas bazowy (ręczny mail z grafikami) do uzupełnienia przez Monikę. Wysyłka z MailerLite po OK Moniki.",
+   "savedPLN": 350,
+   "plnNote": "Wycena rynkowa (szac.): mail z 5 grafikami (300 zł) + poprawka przycisku na stronie (50 zł).",
    "id": "2026-12-03-1500-byle-rakiety-inner-circle-mail"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "17:05",
+   "what": "System zbudował i opublikował w Easytools stronę oferty specjalnej SOUL MATES (pakiet za 111 zł, screen od Karoliny), przepiął na nią guziki strony głównej, założył kursy STRONA OFERTOWA™ i TWOJA „TAK”-OFERTA™ z paywallem i ustawił przekierowania po zakupie.",
+   "project": "LANDINGI",
+   "meMin": 35,
+   "osMin": 60,
+   "baseMin": 105,
+   "meanwhile": "Oglądałam nowy film wojenny.",
+   "note": "baseMin wg Moniki: co najmniej 3 razy dłużej niż jej czas, bo wszystko trzeba by ręcznie przeklikać w Easytools.",
+   "savedPLN": 1200,
+   "plnNote": "Wycena rynkowa (szac.): krótki landing upsell z poprawkami (600 zł) + 2 kursy w Easytools z paywallem i opisami w portalu (2 × 250 zł) + przepięcie guzików i przekierowań (100 zł).",
+   "id": "2026-12-05-1705-oferta-specjalna-soulmates-kursy"
   }
  ]
 }
