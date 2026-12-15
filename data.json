@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:07:37+00:00",
+ "updated": "2026-12-15T20:07:40+00:00",
  "days": {
   "2026-10-31": {
    "date": "2026-10-31",
@@ -743,6 +743,30 @@
      "time": "17:05"
     }
    ]
+  },
+  "2026-12-15": {
+   "date": "2026-12-15",
+   "dayNo": 46,
+   "title": "Nowa strona główna w 10 minut mojej pracy",
+   "lead": "rakietaOS buduje i publikuje nową stronę główną monikabochynska.pl oraz podstronę Inner Circle z 5 miejscami VIP. Ja daję 10 minut, kiedyś zeszłaby mi na to godzina.",
+   "story": [
+    {
+     "text": "rakietaOS buduje stronę główną monikabochynska.pl w Easytools, w stylu Mastermindu, i ją publikuje.",
+     "time": "12:34"
+    },
+    {
+     "text": "Powstaje podstrona /rb-inner-circle: 5 miejsc VIP za 299 zł, cena widoczna z limitem.",
+     "time": "12:34"
+    },
+    {
+     "text": "Cena 219 zł zostaje ukryta. Dostęp tylko z linka na stronie Klubu, więc rakietaOS przestawia ceny w koszyku i podmienia link dla Klubowiczek.",
+     "time": "12:34"
+    },
+    {
+     "text": "Ja w tym czasie jem śniadanie. Moja praca: 10 minut, rakietaOS: 24 minuty.",
+     "time": "12:34"
+    }
+   ]
   }
  },
  "entries": [
@@ -1400,6 +1424,20 @@
    "savedPLN": 1200,
    "plnNote": "Wycena rynkowa (szac.): krótki landing upsell z poprawkami (600 zł) + 2 kursy w Easytools z paywallem i opisami w portalu (2 × 250 zł) + przepięcie guzików i przekierowań (100 zł).",
    "id": "2026-12-05-1705-oferta-specjalna-soulmates-kursy"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "12:34",
+   "what": "Zbudował i opublikował stronę główną monikabochynska.pl w Easytools, utworzył podstronę /rb-inner-circle (5 miejsc VIP za 299 zł) oraz przestawił ceny w koszyku Inner Circle i podmienił link dla Klubowiczek.",
+   "project": "LANDINGI",
+   "meMin": 10,
+   "osMin": 24,
+   "baseMin": 60,
+   "meanwhile": "Jadłam śniadanie.",
+   "note": "Strona główna w stylu Mastermindu; cena 299 zł widoczna z limitem 5 sztuk, cena 219 zł ukryta i dostępna tylko z linka na stronie Klubu.",
+   "savedPLN": 3500,
+   "plnNote": "Wycena rynkowa (szac.): nowa odsłona strony głównej monikabochynska.pl (2000 zł) + projekt landingu /rb-inner-circle (1500 zł); zmiana cen i linków bez wyceny.",
+   "id": "2026-12-15-1234-strona-glowna-inner-circle"
   }
  ]
 }
