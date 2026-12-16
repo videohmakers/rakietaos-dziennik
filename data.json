@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:07:40+00:00",
+ "updated": "2026-12-16T20:02:37+00:00",
  "days": {
   "2026-10-31": {
    "date": "2026-10-31",
@@ -767,6 +767,34 @@
      "time": "12:34"
     }
    ]
+  },
+  "2026-12-16": {
+   "date": "2026-12-16",
+   "dayNo": 47,
+   "title": "Skłamałam! Kocham mieć mały biznes",
+   "lead": "rakietaOS montuje 9-sekundową rolkę tekstową „Skłamałam!”, a potem sam poprawia swój skill, żeby napisy nie wchodziły pod ikonki Instagrama. Ja daję 6 minut, rakietaOS 23.",
+   "story": [
+    {
+     "text": "rakietaOS montuje rolkę tekstową BWT „Skłamałam! Kocham mieć mały biznes”: 9 sekund, 11 zdań w stylu marki.",
+     "time": "14:35"
+    },
+    {
+     "text": "Moja praca: 3 minuty. Kiedyś taka rolka zajmowała mi 15. W tym czasie drukuję umowy.",
+     "time": "14:35"
+    },
+    {
+     "text": "Po publikacji widzę, że napisy wchodzą pod ikonki IG po prawej.",
+     "time": "14:46"
+    },
+    {
+     "text": "rakietaOS poprawia strefę bezpieczną w skillu montażu, w zasadach i w narzędziach. Od teraz same przesuwają elementy z tej strefy. Ja w tym czasie robię zupę pomidorową.",
+     "time": "14:46"
+    }
+   ],
+   "turbulence": {
+    "text": "Opublikowana rolka „Skłamałam” miała napisy pod kolumną ikonek IG. Nie poprawiamy jednej rolki, tylko skill: rakietaOS dopisuje strefę bezpieczną do zasad i narzędzi, więc kolejne rolki omijają ją same.",
+    "title": "Napisy pod ikonkami Instagrama"
+   }
   }
  },
  "entries": [
@@ -1438,6 +1466,33 @@
    "savedPLN": 3500,
    "plnNote": "Wycena rynkowa (szac.): nowa odsłona strony głównej monikabochynska.pl (2000 zł) + projekt landingu /rb-inner-circle (1500 zł); zmiana cen i linków bez wyceny.",
    "id": "2026-12-15-1234-strona-glowna-inner-circle"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "14:35",
+   "what": "Zmontowałam 9-sekundową rolkę tekstową BWT „Skłamałam! Kocham mieć mały biznes” z listą 11 zdań w stylu marki.",
+   "project": "CONTENT · Montaż rolek",
+   "meMin": 3,
+   "osMin": 8,
+   "baseMin": 15,
+   "meanwhile": "Drukowałam umowy, czyli zajmowałam się papierkologią.",
+   "note": "Rolka tekstowa (ściana tekstu na nagraniu), bez napisów słowo po słowie. Czas bazowy dla rolki tekstowej: 15 min.",
+   "savedPLN": 150,
+   "plnNote": "Wycena rynkowa (szac.): montaż 9-sekundowej rolki tekstowej w stylu marki (150 zł).",
+   "id": "2026-12-16-1435-rolka-sklamalam"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "14:46",
+   "what": "Poprawiłam strefę bezpieczną w skillu montażu rolek BWT (kolumna ikonek Instagrama) w zasadach i w narzędziach.",
+   "project": "CONTENT · Montaż rolek",
+   "meMin": 3,
+   "osMin": 15,
+   "meanwhile": "Zupę pomidorową robiłam.",
+   "note": "Po publikacji rolki „Skłamałam” napisy wchodziły pod ikonki IG po prawej; od teraz narzędzia same przesuwają elementy z tej strefy.",
+   "savedPLN": 100,
+   "plnNote": "Wycena rynkowa (szac.): poprawka szablonu montażu rolek – strefa bezpieczna IG w zasadach i narzędziach (100 zł).",
+   "id": "2026-12-16-1446-strefa-bezpieczna-ig"
   }
  ]
 }
