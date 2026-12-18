@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:02:37+00:00",
+ "updated": "2026-12-18T20:02:36+00:00",
  "days": {
   "2026-10-31": {
    "date": "2026-10-31",
@@ -795,6 +795,26 @@
     "text": "Opublikowana rolka „Skłamałam” miała napisy pod kolumną ikonek IG. Nie poprawiamy jednej rolki, tylko skill: rakietaOS dopisuje strefę bezpieczną do zasad i narzędzi, więc kolejne rolki omijają ją same.",
     "title": "Napisy pod ikonkami Instagrama"
    }
+  },
+  "2026-12-18": {
+   "date": "2026-12-18",
+   "dayNo": 49,
+   "title": "Bizneswoman, powtarzajmy razem",
+   "lead": "rakietaOS montuje rolkę tekstową „Bizneswoman, powtarzajmy razem” z 9 zasadami. Pierwszy raz z nową strefą bezpieczną IG: ja daję 2 minuty, kiedyś zajmowało mi to 15.",
+   "story": [
+    {
+     "text": "rakietaOS montuje rolkę tekstową BWT „Bizneswoman, powtarzajmy razem”: lista 9 zasad w stylu marki.",
+     "time": "11:06"
+    },
+    {
+     "text": "Tekst stoi poza kolumną ikonek Instagrama. Działa poprawka strefy bezpiecznej ze środy.",
+     "time": "11:06"
+    },
+    {
+     "text": "Moja praca: 2 minuty, rakietaOS: 7. Kiedyś taka rolka zajmowała mi 15. W tym czasie piję herbatę.",
+     "time": "11:06"
+    }
+   ]
   }
  },
  "entries": [
@@ -1493,6 +1513,20 @@
    "savedPLN": 100,
    "plnNote": "Wycena rynkowa (szac.): poprawka szablonu montażu rolek – strefa bezpieczna IG w zasadach i narzędziach (100 zł).",
    "id": "2026-12-16-1446-strefa-bezpieczna-ig"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "11:06",
+   "what": "Zmontowałam rolkę tekstową BWT „Bizneswoman, powtarzajmy razem” z listą 9 zasad w stylu marki, z nową strefą bezpieczną IG.",
+   "project": "CONTENT · Montaż rolek",
+   "meMin": 2,
+   "osMin": 7,
+   "baseMin": 15,
+   "meanwhile": "Piłam herbatę.",
+   "note": "Rolka tekstowa (ściana tekstu na nagraniu), tekst poza kolumną ikonek Instagrama.",
+   "savedPLN": 150,
+   "plnNote": "Wycena rynkowa (szac.): montaż rolki tekstowej w stylu marki (150 zł).",
+   "id": "2026-12-18-1106-rolka-powtarzajmy-razem"
   }
  ]
 }
