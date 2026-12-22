@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:03:06+00:00",
+ "updated": "2026-12-22T20:02:37+00:00",
  "days": {
   "2026-10-31": {
    "date": "2026-10-31",
@@ -847,6 +847,30 @@
      "time": "11:55"
     }
    ]
+  },
+  "2026-12-22": {
+   "date": "2026-12-22",
+   "dayNo": 53,
+   "title": "Pierwszy mail z cyklu The Inner Circle",
+   "lead": "rakietaOS projektuje pierwszy mail z cyklu The Inner Circle w różu i granacie, w 3 wersjach do wyboru. Ja daję 4 minuty, rakietaOS 7, kiedyś zajmowało mi to 30.",
+   "story": [
+    {
+     "text": "Mam tekst maila napisany przez ChatGPT na bazie strony /rb-inner-circle.",
+     "time": "16:41"
+    },
+    {
+     "text": "rakietaOS projektuje pierwszy mail z cyklu The Inner Circle w różu i granacie Flaming & Co. Dostaję 3 wersje do wyboru.",
+     "time": "16:41"
+    },
+    {
+     "text": "rakietaOS pakuje mail do MailerLite i przygotowuje wersję tekstową.",
+     "time": "16:41"
+    },
+    {
+     "text": "Moja praca: 4 minuty na brief, wybór wersji i poprawki. rakietaOS: 7. Kiedyś zajmowało mi to 30. W tym czasie robię dwie b-rolki na Instagrama i wrzucam je na rolki próbne.",
+     "time": "16:41"
+    }
+   ]
   }
  },
  "entries": [
@@ -1572,6 +1596,20 @@
    "savedPLN": 850,
    "plnNote": "Wycena rynkowa (szac.): sekcja o The Inner Circle na dwóch stronach (2 × 300 zł) + 3 grafiki z zaproszeniem (3 × 50 zł) + obróbka 7 opinii z markerem (100 zł); sprawdzenie stron i koszyków, licznik, automatyzacja i usunięcie przekreślonych cen bez wyceny.",
    "id": "2026-12-20-1155-oferta-specjalna-klub-rb"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "16:41",
+   "what": "Zaprojektowałam pierwszy mail z cyklu The Inner Circle w różu i granacie Flaming & Co (3 wersje do wyboru), spakowałam go do MailerLite i przygotowałam wersję tekstową.",
+   "project": "CONTENT · Projektowanie karuzel",
+   "meMin": 4,
+   "osMin": 7,
+   "baseMin": 30,
+   "meanwhile": "Zrobiłam sobie dwie b-rolki na Instagrama i wrzuciłam je na rolki próbne.",
+   "note": "Tekst maila napisał ChatGPT na bazie strony /rb-inner-circle. meMin to szacunek: brief, wybór wersji i poprawki.",
+   "savedPLN": 300,
+   "plnNote": "Wycena rynkowa (szac.): projekt maila newslettera z grafikami w 3 wersjach, paczka do MailerLite i wersja tekstowa (300 zł); tekst maila z ChatGPT bez wyceny.",
+   "id": "2026-12-22-1641-newsletter-inner-circle-1"
   }
  ]
 }
