@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:02:37+00:00",
+ "updated": "2026-12-29T20:02:54+00:00",
  "days": {
   "2026-10-31": {
    "date": "2026-10-31",
@@ -871,6 +871,26 @@
      "time": "16:41"
     }
    ]
+  },
+  "2026-12-29": {
+   "date": "2026-12-29",
+   "dayNo": 60,
+   "title": "Prezent noworoczny w godzinę",
+   "lead": "Przygotowuję noworoczną promocję dla Klubu Rakieta Biznesu™ i Inner Circle. rakietaOS edytuje strony bezpośrednio w Easytools, a ceny same wrócą do normy po 31.12.",
+   "story": [
+    {
+     "text": "Na stronie Klubu pojawia się pasek z licznikiem i ceny 333/1888 zł. rakietaOS dodaje dwa ukryte warianty w Easytools i publikuje. Tryb rat w wariancie 333 ustawiam sama.",
+     "time": "14:09"
+    },
+    {
+     "text": "Powstaje strona /prezent-noworoczny z dwoma prezentami do otwarcia. Podstrona Inner Circle dostaje pasek, licznik i cenę 219 zł z ukrytym wariantem. Po 31.12 wszystko wraca samo do zwykłych cen.",
+     "time": "14:44"
+    }
+   ],
+   "turbulence": {
+    "text": "Trybu rat w wariancie 333 nie ustawiłyśmy przez połączenie z Easytools. Zrobiłam to sama w panelu.",
+    "title": "Raty ręcznie"
+   }
   }
  },
  "entries": [
@@ -1610,6 +1630,32 @@
    "savedPLN": 300,
    "plnNote": "Wycena rynkowa (szac.): projekt maila newslettera z grafikami w 3 wersjach, paczka do MailerLite i wersja tekstowa (300 zł); tekst maila z ChatGPT bez wyceny.",
    "id": "2026-12-22-1641-newsletter-inner-circle-1"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "14:09",
+   "what": "Prezent noworoczny na stronie Rakieta Biznesu™ Klub: pasek z licznikiem, ceny 333/1888 z automatycznym powrotem po 31.12 i dwa ukryte warianty w Easytools.",
+   "project": "LANDINGI",
+   "meMin": 20,
+   "osMin": 30,
+   "meanwhile": "piłam kawę",
+   "note": "Edycja strony bezpośrednio przez połączenie z Easytools i publikacja; tryb rat w wariancie 333 Monika ustawiła ręcznie. Czas bazowy niepodany.",
+   "savedPLN": 300,
+   "plnNote": "Wycena rynkowa (szac.): akcja na landingu – pasek z licznikiem i ceny promocyjne z wariantami (300 zł)",
+   "id": "2026-12-29-1409-prezent-noworoczny-klub-rb"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "14:44",
+   "what": "Strona /prezent-noworoczny z dwoma otwieranymi prezentami, podstrona Inner Circle z paskiem, licznikiem i ceną 219 zł oraz ukryty wariant za 219 zł; wszystko wraca samo do zwykłych cen po 31.12.",
+   "project": "LANDINGI",
+   "meMin": 15,
+   "osMin": 28,
+   "meanwhile": "jadłam obiad",
+   "note": "Edycja i publikacja bezpośrednio w Easytools; czas bazowy niepodany.",
+   "savedPLN": 1800,
+   "plnNote": "Wycena rynkowa (szac.): projekt strony /prezent-noworoczny z otwieranymi prezentami (1500 zł) + akcja na landingu Inner Circle z paskiem i licznikiem (300 zł)",
+   "id": "2026-12-29-1444-prezent-noworoczny-strona-i-inner-circle"
   }
  ]
 }
