@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:02:54+00:00",
+ "updated": "2027-01-01T20:02:43+00:00",
  "days": {
   "2026-10-31": {
    "date": "2026-10-31",
@@ -891,6 +891,22 @@
     "text": "Trybu rat w wariancie 333 nie ustawiłyśmy przez połączenie z Easytools. Zrobiłam to sama w panelu.",
     "title": "Raty ręcznie"
    }
+  },
+  "2027-01-01": {
+   "date": "2027-01-01",
+   "dayNo": 63,
+   "title": "Czterdziestka w nowym stylu",
+   "lead": "Pierwszy dzień 2027 i pierwsza karuzela w nowym stylu feedu. Na 40. urodziny powstaje 11 slajdów, runda poprawek i 4 wersje okładki.",
+   "story": [
+    {
+     "text": "Szukamy z rakietaOS nowego stylu feedu na 2027.",
+     "time": "15:16"
+    },
+    {
+     "text": "Powstaje karuzela BWT na moje 40. urodziny: 11 slajdów, w tym jeden z wideo. Robimy rundę poprawek i 4 wersje okładki. Mnie to zajmuje 15 minut, kiedyś godzinę.",
+     "time": "16:07"
+    }
+   ]
   }
  },
  "entries": [
@@ -1656,6 +1672,20 @@
    "savedPLN": 1800,
    "plnNote": "Wycena rynkowa (szac.): projekt strony /prezent-noworoczny z otwieranymi prezentami (1500 zł) + akcja na landingu Inner Circle z paskiem i licznikiem (300 zł)",
    "id": "2026-12-29-1444-prezent-noworoczny-strona-i-inner-circle"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "16:07",
+   "what": "Karuzela BWT na 40. urodziny w nowym stylu 2027: 11 slajdów (w tym jeden z wideo), runda poprawek i 4 wersje okładki.",
+   "project": "CONTENT · Projektowanie karuzel",
+   "meMin": 15,
+   "osMin": 10,
+   "baseMin": 60,
+   "meanwhile": "Zrobiłam sobie kanapki i zjadłam podwieczorek.",
+   "note": "meMin i osMin to szacunek z czasu rozmowy. Bazowo rozbudowana karuzela 1 h. Wcześniej tego samego dnia (od 15:16) szukaliśmy nowego stylu feedu na 2027, tego czasu tu nie liczę.",
+   "savedPLN": 300,
+   "plnNote": "Wycena rynkowa (szac.): karuzela rozbudowana – 11 slajdów z wideo, runda poprawek i 4 wersje okładki (300 zł)",
+   "id": "2027-01-01-1607-karuzela-40-urodziny"
   }
  ]
 }
