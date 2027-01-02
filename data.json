@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:02:43+00:00",
+ "updated": "2027-01-02T20:02:59+00:00",
  "days": {
   "2026-10-31": {
    "date": "2026-10-31",
@@ -907,6 +907,18 @@
      "time": "16:07"
     }
    ]
+  },
+  "2027-01-02": {
+   "date": "2027-01-02",
+   "dayNo": 64,
+   "title": "Rolka w stylu karuzel",
+   "lead": "Testuję nowy format rolki: poziomy film na ciemnym tle i napisy nad nim w stylu karuzel 2027. Mnie to zajmuje 5 minut, kiedyś pół godziny.",
+   "story": [
+    {
+     "text": "Montujemy z rakietaOS rolkę BWT „Jak bardzo faktycznie tego chcesz?”. Z 44 sekund nagrania zostają 23. Poziomy film ląduje na ciemnym tle, napisy nad nim wyglądają jak moje karuzele. Ja nagrywam, piszę brief i wybieram układ napisów. Potem jem obiad.",
+     "time": "15:38"
+    }
+   ]
   }
  },
  "entries": [
@@ -1686,6 +1698,20 @@
    "savedPLN": 300,
    "plnNote": "Wycena rynkowa (szac.): karuzela rozbudowana – 11 slajdów z wideo, runda poprawek i 4 wersje okładki (300 zł)",
    "id": "2027-01-01-1607-karuzela-40-urodziny"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "15:38",
+   "what": "Zmontowałam rolkę BWT „Jak bardzo faktycznie tego chcesz?” w nowym formacie: poziomy film na ciemnym tle, napisy nad filmem w stylu karuzel 2027.",
+   "project": "CONTENT · Projektowanie karuzel",
+   "meMin": 5,
+   "osMin": 15,
+   "baseMin": 30,
+   "meanwhile": "Jadłam obiad.",
+   "note": "meMin to szacunek (nagranie, brief, wybór układu napisów), osMin z czasu rozmowy. Rolka gadana, 23 s z 44 s nagrania.",
+   "savedPLN": 150,
+   "plnNote": "Wycena rynkowa (szac.): montaż rolki mówionej z napisami w nowym formacie (150 zł)",
+   "id": "2027-01-02-1538-rolka-priorytety"
   }
  ]
 }
